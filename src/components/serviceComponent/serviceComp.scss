@@ -1,0 +1,219 @@
+.service {
+    background-image: url('https://preview.colorlib.com/theme/fitnessclub/assets/img/gallery/section_bg01.png.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 150px 0;
+    margin: 100px 0;
+
+    p {
+        display: flex;
+        align-items: center;
+        color: #f04e3c;
+        text-transform: uppercase;
+        font-size: 25px;
+        font-weight: 600;
+        margin-bottom: 20px;
+
+        .line {
+            width: 50px;
+            height: 2px;
+            background-color: #f04e3c;
+            margin-right: 15px;
+        }
+
+        @media (max-width: 768px) {
+            font-size: 19px;
+
+            .line {
+                width: 41px;
+                height: 1.5px;
+            }
+        }
+
+    }
+
+    h2 {
+        color: #fff;
+        font-size: 44px;
+        font-weight: 800;
+
+        @media (max-width: 768px) {
+            font-size: 29px;
+            font-weight: 700;
+        }
+    }
+
+    .becomeMemberBtn {
+        border: none;
+        outline: none;
+        padding: 15px 25px;
+        background-color: #ff1313;
+        width: 50%;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 500;
+        text-transform: uppercase;
+        border-radius: 3px;
+        position: relative;
+        z-index: 2;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        span {
+            z-index: 1;
+            margin-right: 10px;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 0%;
+            height: 100%;
+            background: #a70f0f;
+            z-index: 1;
+            // border-radius: 3px;
+            transition: .5s;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 50%;
+            width: 0%;
+            height: 100%;
+            background: #a70f0f;
+            z-index: 0;
+            // border-radius: 3px;
+            transition: .5s;
+        }
+
+        &:hover {
+            &::before {
+                width: 100%;
+            }
+
+            &::after {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            // width: 100%;
+            padding: 10px 20px;
+            // padding: 0;
+            text-align: center;
+
+            span {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            width: 100%;
+            margin-top: 25px;
+        }
+    }
+
+    .service-card {
+        background-color: #fff;
+        padding: 20px;
+        height: 400px;
+        position: relative;
+        transition: .5s;
+        overflow: hidden;
+        gap: 15px;
+
+        @media (max-width:768px) {
+            height: 300px;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        &:hover {
+            .serviceBtn {
+                transform: translateY(0);
+            }
+        }
+
+        i {
+            color: #000;
+            font-size: 25px;
+            margin-bottom: 20px;
+
+            &:hover {
+                color: #f04e3c;
+            }
+
+            @media (max-width:768px) {
+                font-size: 19px;
+                margin-bottom: 15px;
+            }
+        }
+
+        .card-title {
+            cursor: pointer;
+            color: #000;
+            font-size: 23px;
+
+            &:hover {
+                color: #f04e3c;
+            }
+
+            @media (max-width:768px) {
+                font-size: 18px;
+                font-weight: 600;
+            }
+        }
+
+        .card-text {
+            color: #000;
+            font-weight: 400;
+            font-size: 17px;
+            margin: 20px 0;
+            text-transform: capitalize;
+
+            @media (max-width:768px) {
+                font-size: 14px;
+                margin: 16px 0;
+                font-weight: 500;
+            }
+        }
+
+        .serviceBtn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0;
+            width: 100%;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            transform: translateY(100%);
+            transition: .5s;
+            padding: 15px 20px;
+            font-size: 15px;
+
+            i {
+                z-index: 1002;
+                color: #fff;
+                font-size: 17px;
+                display: inline-block;
+            }
+
+            @media (max-width:768px) {
+                font-size: 13px;
+                padding: 10px;
+
+                span {
+                    font-size: 11px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+body {
+    position: relative;
+    min-height: 100vh;
+    max-width: 100vw;
+    width: 100%;
+    /* overflow-x: hidden; */
+}
+
+/* ::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+    height: 63px;
+    transition: .3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff1313;
+} */

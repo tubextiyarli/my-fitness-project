@@ -1,0 +1,211 @@
+.trainers {
+    padding: 50px 0;
+    margin: 50px 0;
+
+    p {
+        display: flex;
+        align-items: center;
+        color: #f04e3c;
+        text-transform: uppercase;
+        font-size: 25px;
+        font-weight: 600;
+        margin-bottom: 20px;
+
+        .line {
+            width: 50px;
+            height: 2px;
+            background-color: #f04e3c;
+            margin-right: 15px;
+        }
+
+        @media (max-width:768px) {
+            font-size: 19px;
+
+            .line {
+                width: 41px;
+                height: 1.5px;
+            }
+        }
+    }
+
+    h2 {
+        font-size: 41px;
+        font-weight: 700;
+
+        @media (max-width: 768px) {
+            font-size: 27px;
+        }
+    }
+
+    .becomeMemberBtn {
+        border: none;
+        outline: none;
+        padding: 15px 25px;
+        background-color: #ff1313;
+        width: 50%;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 500;
+        text-transform: uppercase;
+        border-radius: 3px;
+        position: relative;
+        z-index: 2;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        span {
+            z-index: 1;
+            margin-right: 10px;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 0%;
+            height: 100%;
+            background: #a70f0f;
+            z-index: 1;
+            // border-radius: 3px;
+            transition: .5s;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 50%;
+            width: 0%;
+            height: 100%;
+            background: #a70f0f;
+            z-index: 0;
+            // border-radius: 3px;
+            transition: .5s;
+        }
+
+        &:hover {
+            &::before {
+                width: 100%;
+            }
+
+            &::after {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            // width: 100%;
+            padding: 10px 20px;
+            // padding: 0;
+            text-align: center;
+
+            span {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            width: 100%;
+            margin-top: 25px;
+        }
+    }
+
+    .trainerCard {
+        background: url('https://preview.colorlib.com/theme/fitnessclub/assets/img/gallery/team1.png.webp');
+        background-size: cover;
+        background-position: center;
+        height: 600px;
+        width: 31%;
+        margin: 13px;
+        padding: 0 !important;
+        overflow: hidden;
+
+        &:nth-child(2) {
+            background: url('https://preview.colorlib.com/theme/fitnessclub/assets/img/gallery/team2.png.webp');
+            background-size: cover;
+            background-position: center;
+        }
+
+        &:nth-child(3) {
+            background: url('https://preview.colorlib.com/theme/fitnessclub/assets/img/gallery/team3.png.webp');
+            background-size: cover;
+            background-position: center;
+        }
+
+        @media (max-width:768px) {
+            width: 29%;
+            margin: 10px;
+        }
+
+        @media (max-width:480px) {
+            width: 100%;
+            // margin: 10px;
+        }
+
+        .card-text {
+            transition: .3s;
+            width: 100%;
+            height: auto;
+            padding: 20px 30px;
+            transform: translateY(50px);
+
+            @media (max-width:768px) {
+                padding: 10px 20px;
+            }
+
+            p {
+                font-size: 18px;
+
+                @media (max-width:768px) {
+                    font-size: 13px;
+                    font-weight: 600;
+                }
+            }
+
+            h2 {
+                color: #fff;
+                font-weight: 700;
+                font-size: 27px;
+                margin-bottom: 41px;
+
+                @media (max-width:768px) {
+                    font-size: 21px;
+                }
+            }
+
+            .social-icons {
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 15px;
+                transform: translateY(100px);
+
+                i {
+                    color: #fff;
+                }
+            }
+        }
+
+        &:hover {
+            .card-text {
+                transform: translateY(0);
+                background: #ff1313;
+
+                .social-icons {
+                    transform: translateY(0);
+                }
+            }
+
+            p {
+                color: #fff;
+
+                .line {
+                    background-color: #fff;
+                }
+            }
+        }
+    }
+}

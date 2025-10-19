@@ -1,0 +1,104 @@
+footer {
+    padding: 63px;
+    background-color: black;
+    background: url('https://preview.colorlib.com/theme/fitnessclub/assets/img/gallery/section_bg03.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    @media (max-width: 768px) {
+        padding-top: 11px;
+    }
+
+    .col {
+        display: flex;
+        align-items: flex-start;
+        // justify-content: center;
+        flex-direction: column;
+        margin-bottom: 30px;
+
+        @media (max-width: 480px) {
+            margin-bottom: 1px !important;
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    h2 {
+        color: white;
+        margin-top: 50px;
+        padding-left: 33px;
+        margin-bottom: 33px;
+        font-size: 23px;
+
+        @media (max-width: 480px) {
+            margin-bottom: 15px;
+        }
+    }
+
+    span {
+        color: #ccc;
+        margin: 25px 0;
+    }
+
+    ul {
+        li {
+            margin: 11px 0;
+
+            a {
+                color: #ccc;
+                font-size: 18px;
+                margin: 15px 0;
+                transition: .3s;
+
+                &:hover {
+                    color: #ff1313;
+                    margin-left: 4px;
+                }
+            }
+
+            @media (max-width: 480px) {
+                margin: 7px 0;
+            }
+        }
+    }
+
+    .terms {
+        display: flex;
+        width: 100%;
+        padding: 0 30px !important;
+
+        .next-to-line-text {
+            color: white;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            width: 150px;
+
+            &:hover {
+                color: green;
+            }
+        }
+
+        .text-1 {
+            border-right: 1px solid white;
+        }
+
+        .text-2 {
+            width: 190px;
+        }
+    }
+
+    .footer-links {
+        .footerLink {
+            margin-right: 30px;
+            font-size: 25px;
+            color: #ccc;
+            transition: .3s;
+
+            &:hover {
+                color: #ff1313;
+                transform: rotateY(180deg);
+            }
+        }
+    }
+}

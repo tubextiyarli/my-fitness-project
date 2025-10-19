@@ -1,0 +1,36 @@
+.toUpBtn {
+    // padding: 10px 20px;
+    background-color: #ff1313;
+    color: #fff;
+    font-size: 22px;
+    // font-weight: 500;
+    // text-transform: uppercase;
+    border-radius: 50%;
+    width: 63px;
+    height: 63px;
+    position: fixed;
+    bottom: 33px;
+    right: 33px;
+    z-index: 200000;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+
+    @media (max-width: 768px) {
+        font-size: 19px;
+        width: 57px;
+        height: 57px;
+        bottom: 17px;
+        right: 17px;
+    }
+
+    @media (max-width: 425px) {
+        font-size: 15px;
+        width: 49px;
+        height: 49px;
+        bottom: 17px;
+        right: 17px;
+    }
+}
